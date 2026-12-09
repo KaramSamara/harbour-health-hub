@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 480 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a calm harbour at sunrise">
+<defs><linearGradient id="skE3F2EF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E3F2EF"/><stop offset="1" stop-color="#FFF3DC"/></linearGradient></defs>
+<rect width="480" height="400" fill="url(#skE3F2EF)"/>
+<circle cx="330" cy="190" r="62" fill="#F2A65A" opacity=".9"/>
+<circle cx="330" cy="190" r="90" fill="#F2A65A" opacity=".18"/>
+<path d="M0 235 Q80 190 160 225 T320 215 T480 230 V400 H0z" fill="#2C8C91" opacity=".55"/>
+<path d="M0 270 Q90 240 180 268 T360 262 T480 272 V400 H0z" fill="#0B5D63"/>
+<path d="M0 320 Q100 295 200 320 T400 316 T480 322 V400 H0z" fill="#fff" opacity=".12"/>
+<g transform="translate(120 205)"><path d="M0 60 H110 L95 82 H15z" fill="#fff"/><path d="M52 55 V-35 L98 50z" fill="#FFF8EA"/><path d="M46 55 V-20 L12 52z" fill="#F6D9B0"/></g>
+<path d="M-10 250 Q40 205 100 238 L100 262 H-10z" fill="#1F4F4F" opacity=".35"/>
+<g stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"><path d="M300 300q10-8 20 0t20 0"/><path d="M360 340q10-8 20 0t20 0"/><path d="M220 350q10-8 20 0t20 0"/></g>
+</svg>

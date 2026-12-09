@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#0B5D63">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book an Appointment | Harbour Health Hub</title>
+<meta name="description" content="Send a booking request in one minute. Choose a service, a day and a time. Our team will confirm by email or phone.">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&amp;family=Poppins:wght@600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+<div class="wrap bar">
+<a class="logo" href="../index.html" aria-label="Harbour Health Hub, home"><img src="../images/logo.svg" alt="" width="44" height="44"><span>Harbour<br>Health Hub</span></a>
+<nav class="main" id="main-nav" aria-label="Main"><a href="../index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="memberships.html">Memberships</a><a href="resources.html">Resources</a><a href="contact.html">Contact</a></nav>
+<div class="hdr-right"><a class="btn primary small" href="booking.html">Book now</a><button class="burger" id="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span class="lbl">Menu</span></button></div>
+</div>
+</header>
+<main id="main">
+<section class="page-title"><div class="wrap"><p class="crumb">Home › Book now</p><h1 style="font-size:40px">Book or ask a question</h1><p class="lead" style="margin:8px 0 0">Fill in the form and we will confirm your booking by email or phone.</p></div></section>
+<div class="wrap"><div class="callstrip">Prefer to talk? Call <strong>(02) 5550 0123</strong> and we will book it with you.</div></div>
+<div class="wrap formgrid"><div class="formcard"><form data-validate="booking" novalidate>
+<p class="formnote">This form sends a <strong>request</strong>. A team member checks the diary and confirms your booking. Please do not write medical details here. In an emergency call 000.</p>
+<div class="fld"><label for="name">Full name *</label><input id="name" name="name" type="text" data-label="Full name"  autocomplete="name" aria-describedby="name-e"><p class="err" id="name-e" role="alert"></p><p class="okmsg">Looks good</p></div>
+<div class="two"><div class="fld"><label for="email">Email address *</label><input id="email" name="email" type="email" data-label="Email address"  autocomplete="email" aria-describedby="email-e"><p class="err" id="email-e" role="alert"></p><p class="okmsg">Looks good</p></div><div class="fld"><label for="phone">Phone number (optional)</label><input id="phone" name="phone" type="tel" data-label="Phone number (optional)"  autocomplete="tel" aria-describedby="phone-e"><p class="err" id="phone-e" role="alert"></p><p class="okmsg">Looks good</p></div></div>
+<div class="fld"><label for="service">Service *</label><select id="service" name="service" data-label="Service" aria-describedby="service-e"><option value="">Choose a service</option><option value="General health consultations">General health consultations</option><option value="Physiotherapy">Physiotherapy</option><option value="Mental wellbeing counselling">Mental wellbeing counselling</option><option value="Nutrition advice">Nutrition advice</option><option value="Fitness classes">Fitness classes</option><option value="Health checks">Health checks</option></select><p class="err" id="service-e" role="alert"></p><p class="okmsg">Looks good</p></div>
+<div class="two"><div class="fld"><label for="date">Preferred date *</label><input id="date" name="date" type="date" data-label="Preferred date"   aria-describedby="date-e"><p class="err" id="date-e" role="alert"></p><p class="okmsg">Looks good</p></div><div class="fld"><label for="time">Preferred time *</label><select id="time" name="time" data-label="Preferred time" aria-describedby="time-e"><option value="">Choose a time</option><option value="08:00">08:00</option><option value="08:30">08:30</option><option value="09:00">09:00</option><option value="09:30">09:30</option><option value="10:00">10:00</option><option value="10:30">10:30</option><option value="11:00">11:00</option><option value="11:30">11:30</option><option value="12:00">12:00</option><option value="12:30">12:30</option><option value="13:00">13:00</option><option value="13:30">13:30</option><option value="14:00">14:00</option><option value="14:30">14:30</option><option value="15:00">15:00</option><option value="15:30">15:30</option><option value="16:00">16:00</option><option value="16:30">16:30</option><option value="17:00">17:00</option><option value="17:30">17:30</option><option value="18:00">18:00</option></select><p class="err" id="time-e" role="alert"></p><p class="okmsg">Looks good</p></div></div>
+<div class="fld"><label for="message">Message (optional)</label><textarea id="message" name="message" data-label="Message"></textarea><small>For example, if you need extra support.</small></div>
+<div class="chkwrap"><label class="chk" for="consent"><input type="checkbox" id="consent" name="consent" aria-describedby="consent-e"><span>I agree to the <a href="privacy.html" style="text-decoration:underline">Privacy policy</a>. Harbour Health Hub will use my details only to answer my request. *</span></label><div class="fld" style="margin:0"><p class="err" id="consent-e" role="alert"></p></div></div>
+<button class="btn primary" type="submit">Send booking request</button>
+<div class="thanks" id="thanks" tabindex="-1" role="status">Thank you. We will confirm your booking by email or phone.</div></form></div>
+<aside class="side" aria-label="Other ways to contact us"><h2 style="font-size:22px">Prefer to talk?</h2><div class="row"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg><div><strong>Phone</strong><br>(02) 5550 0123</div></div><div class="row"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><div><strong>Email</strong><br>hello@harbourhealthhub.example</div></div><div class="row"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v10H3z"/><path d="M9 21v-6h6v6"/></svg><div><strong>Visit us</strong><br>Sydney, NSW</div></div><div class="row"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><div><strong>What happens next?</strong><br>A team member checks the diary and confirms your booking. This helps us avoid double bookings.</div></div></aside></div>
+</main>
+<noscript><p style="padding:12px 18px;background:#FFF7E6">JavaScript is off. Forms still work by email: please send your details to hello@harbourhealthhub.example or call (02) 5550 0123.</p></noscript>
+<footer>
+<div class="wrap"><div class="cols">
+<div><p><strong>Harbour Health Hub</strong></p><p style="margin-top:8px">A community wellness centre in Sydney, NSW. Affordable health and wellbeing for all ages.</p><p style="margin-top:8px">In an emergency call 000.</p></div>
+<div><span class="fh">Explore</span><a href="about.html">About us</a><a href="services.html">Services</a><a href="memberships.html">Memberships</a><a href="resources.html">Resources</a><a href="booking.html">Book now</a></div>
+<div><span class="fh">Contact and help</span><a href="tel:+61255500123">(02) 5550 0123</a><a href="mailto:hello@harbourhealthhub.example">hello@harbourhealthhub.example</a><a href="accessibility.html">Accessibility statement</a><a href="privacy.html">Privacy policy</a></div>
+</div><div class="copy">© 2026 Harbour Health Hub. Website designed and built by Karam Samara.</div></div>
+</footer>
+<script src="../js/menu.js" defer></script>
+<script src="../js/booking-form.js" defer></script><script>
+(function(){var q=new URLSearchParams(location.search);var s=q.get("service");var el=document.getElementById("service");var dy=q.get("day");var m=document.getElementById("message");if(dy&&m){m.value="Preferred day: "+dy;}if(s&&el){for(var i=0;i<el.options.length;i++){if(el.options[i].value===s){el.selectedIndex=i;}}}})();
+</script>
+</body>
+</html>
